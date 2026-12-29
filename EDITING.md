@@ -4,7 +4,7 @@ Everything personal is in five places. Nothing else needs editing.
 
 | What | File |
 | --- | --- |
-| Name, Chinese name, affiliation, research-interest sentence, links (GitHub / Scholar / CV / Email), navigation labels, section titles + their Chinese annotations, Google Analytics ID | `site.config.yml` |
+| Name, Chinese name, affiliation, research-interest sentence, links (GitHub / Scholar / Email), navigation labels, section titles + their Chinese annotations, Google Analytics ID | `site.config.yml` |
 | Short bio paragraphs (homepage) | `src/content/about.md` |
 | Latest News (one line per update, grouped automatically by year + month) | `src/content/news.yml` |
 | Publications (BibTeX; `selected={true}` shows on the homepage) | `src/content/publications/papers.bib` |
@@ -14,7 +14,6 @@ Everything personal is in five places. Nothing else needs editing.
 Assets:
 
 - Portrait — `public/images/portrait.jpg` (square, 640×640; replace the file to change it).
-- CV — `public/files/cv.pdf` (currently your `Resume_SuryaDuraivenkatesh (6).pdf`).
 - UW logo — `public/images/logos/uw.png` (your W mark, background made transparent).
 
 ## Publication fields
