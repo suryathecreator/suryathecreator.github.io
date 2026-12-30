@@ -1,4 +1,4 @@
-I am an undergraduate at the University of Washington studying computer science and mathematics. I'm currently advised by [Ethan Shen](https://ethanlshen.github.io/). I also collaborate with [Jieyu Zhang](https://jieyuz2.github.io/) and [Aditya Chetan](https://justachetan.github.io/).
+I am an undergraduate at the University of Washington studying computer science and mathematics. I'm grateful to be mentored by [Ethan Shen](https://ethanlshen.github.io/) and advised by [Ali Farhadi](https://homes.cs.washington.edu/~ali/). I also have had the privilege of collaborating with [Jieyu Zhang](https://jieyuz2.github.io/) and [Aditya Chetan](https://justachetan.github.io/).
 
 My research interests include:
 
